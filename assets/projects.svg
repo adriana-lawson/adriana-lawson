@@ -17,7 +17,7 @@
   <text x="400" y="27" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#4A4458">adriana@data-lab: ~/projects</text>
 
   <g font-family="'Courier New', monospace">
-    <text x="40" y="92" font-size="18" fill="#4A4458" font-weight="bold">ls projects</text>
+    <text x="40" y="92" font-size="18" fill="#4A4458" font-weight="bold">things i've built</text>
 
     <rect x="40" y="118" width="12" height="12" rx="3" fill="#FADADD"/>
     <text x="64" y="130" font-size="18" fill="#4A4458" font-weight="bold">customer-churn-analysis</text>
