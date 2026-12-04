@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="turning data into stories" width="100%" />
+<img src="assets/banner.svg" alt="turning data into stories" width="60%" />
 
-<br/><br/>
+<br/>
 
-<img src="assets/about.svg" alt="about me" width="100%" />
+<img src="assets/about.svg" alt="about me" width="60%" />
 
-<br/><br/>
+<br/>
 
-<img src="assets/projects.svg" alt="things i've built" width="100%" />
+<img src="assets/projects.svg" alt="things i've built" width="60%" />
 
 <br/>
 
 [customer churn](https://github.com/adriana-lawson/customer-churn-analysis) · [job postings](https://github.com/adriana-lawson/job-postings-analysis) · [quantium retail](https://github.com/adriana-lawson/quantium-retail-analytics) · [hr attrition](https://github.com/adriana-lawson/hr-attrition-powerbi-dashboard)
 
-<br/><br/>
+<br/>
 
-<img src="assets/contact.svg" alt="let's connect" width="100%" />
+<img src="assets/contact.svg" alt="let's connect" width="60%" />
 
 <br/>
 
