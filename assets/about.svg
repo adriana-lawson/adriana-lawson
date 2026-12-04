@@ -1,3 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <defs>
+    <clipPath id="card">
+      <rect width="800" height="360" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="800" height="360" fill="#FFF8E7"/>
+    <rect width="800" height="44" fill="#CFE8F7"/>
+  </g>
+  <rect x="1" y="1" width="798" height="358" rx="20" fill="none" stroke="#FADADD" stroke-width="2"/>
+
+  <circle cx="36" cy="22" r="7" fill="#FADADD"/>
+  <circle cx="58" cy="22" r="7" fill="#CDE8D0"/>
+  <circle cx="80" cy="22" r="7" fill="#FFF8E7"/>
+  <text x="400" y="27" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#4A4458">adriana@data-lab: ~</text>
+
   <g font-family="'Courier New', monospace" font-size="18">
     <text x="40" y="92" fill="#4A4458" font-weight="bold">whoami</text>
     <text x="40" y="120" fill="#6B6478">Adriana Lawson, Business Analytics student</text>
@@ -12,3 +30,4 @@
     <text x="124" y="320" fill="#6B6478">always learning.</text>
     <rect x="302" y="304" width="11" height="20" fill="#CDE8D0"/>
   </g>
+</svg>
