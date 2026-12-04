@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="turning data into stories" width="60%" />
+<img src="assets/banner.svg" alt="turning data into stories" width="100%" />
 
 <br/>
 
-<img src="assets/about.svg" alt="about me" width="60%" />
-
-<br/>
-
-<img src="assets/projects.svg" alt="things i've built" width="60%" />
+<img src="assets/about.svg" alt="about me" width="49%" /> <img src="assets/projects.svg" alt="things i've built" width="49%" />
 
 <br/>
 
@@ -16,7 +12,7 @@
 
 <br/>
 
-<img src="assets/contact.svg" alt="let's connect" width="60%" />
+<img src="assets/contact.svg" alt="let's connect" width="100%" />
 
 <br/>
 
