@@ -1,7 +1,5 @@
 <div align="center">
 
-# hello, world 🌸
-
-<img src="assets/hello.svg" alt="hello, world" />
+<img src="assets/banner.svg" alt="turning data into stories" width="100%" />
 
 </div>
