@@ -14,4 +14,12 @@
 
 [customer churn](https://github.com/adriana-lawson/customer-churn-analysis) · [job postings](https://github.com/adriana-lawson/job-postings-analysis) · [quantium retail](https://github.com/adriana-lawson/quantium-retail-analytics) · [hr attrition](https://github.com/adriana-lawson/hr-attrition-powerbi-dashboard)
 
+<br/><br/>
+
+<img src="assets/contact.svg" alt="let's connect" width="100%" />
+
+<br/>
+
+[github](https://github.com/adriana-lawson) · [linkedin](https://www.linkedin.com/in/adriana-lawson-456638344/)
+
 </div>
